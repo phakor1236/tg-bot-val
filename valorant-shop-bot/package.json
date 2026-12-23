@@ -1,0 +1,12 @@
+{
+  "name": "valorant-shop-bot",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --env-file=.env bot.ts",
+    "check": "tsc"
+  },
+  "dependencies": { "grammy": "^1.30.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.8.0" }
+}
